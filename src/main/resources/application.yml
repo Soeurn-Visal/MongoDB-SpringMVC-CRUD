@@ -1,0 +1,10 @@
+
+spring:
+  mongodb:
+    username: istad
+    password: qwerqwer
+    database: mongodb-realtime        # The database to connect is follow by docker-compose.yml
+    host: localhost
+    port: 27168
+    authentication-database: admin
+
